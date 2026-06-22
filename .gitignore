@@ -1,0 +1,5 @@
+# PlatformIO build output
+.pio/
+
+# Local secrets — never commit. Copy secrets.h.example to secrets.h.
+src/secrets.h
